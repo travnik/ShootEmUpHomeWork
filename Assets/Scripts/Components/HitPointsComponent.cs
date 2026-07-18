@@ -3,22 +3,39 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class HitPointsComponent : MonoBehaviour
+    public sealed class HitPointsComponent : MonoBehaviour, IEnemyHealth
     {
-        public event Action<GameObject> hpEmpty;
-        
-        [SerializeField] private int hitPoints;
-        
-        public bool IsHitPointsExists() {
-            return this.hitPoints > 0;
+        public event Action<GameObject> OnHpEmpty;
+
+        [SerializeField] private int _hitPoints;
+
+        //private TeamComponent _team;
+
+        private void Awake()
+        {
+            //_team = GetComponent<TeamComponent>();
+        }
+
+        public bool IsHitPointsExists()
+        {
+            return _hitPoints > 0;
         }
 
         public void TakeDamage(int damage)
         {
-            this.hitPoints -= damage;
-            if (this.hitPoints <= 0)
+            //if (_team?.IsPlayer == team.IsPlayer)
+            //{
+            //    return;
+            //}
+
+            //if (other.TryGetComponent(out HitPointsComponent hitPoints))
+            //{
+            //    hitPoints.TakeDamage(bullet.Damage);
+            //}
+            _hitPoints -= damage;
+            if (!IsHitPointsExists())
             {
-                this.hpEmpty?.Invoke(this.gameObject);
+                OnHpEmpty?.Invoke(gameObject);
             }
         }
     }

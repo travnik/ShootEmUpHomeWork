@@ -62,12 +62,11 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\GameManager\GameManager.cs" />
-    <Compile Include="Assets\Scripts\Bullets\BulletUtils.cs" />
     <Compile Include="Assets\Scripts\Level\LevelBackground.cs" />
+    <Compile Include="Assets\Scripts\Enemy\IEnemyHealth.cs" />
     <Compile Include="Assets\Scripts\Components\PlayerAttack.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyManager.cs" />
     <Compile Include="Assets\Scripts\Enemy\Agents\EnemyMoveAgent.cs" />
-    <Compile Include="Assets\Scripts\Character\CharacterController.cs" />
     <Compile Include="Assets\Scripts\Components\MoveComponent.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyPositions.cs" />
     <Compile Include="Assets\Scripts\Components\PlayerMovement.cs" />
@@ -81,6 +80,7 @@
     <Compile Include="Assets\Scripts\Bullets\BulletConfig.cs" />
     <Compile Include="Assets\Scripts\Bullets\BulletSystem.cs" />
     <Compile Include="Assets\Scripts\Input\InputService.cs" />
+    <Compile Include="Assets\Scripts\Components\PlayerHitPointsComponent.cs" />
     <Compile Include="Assets\Scripts\Common\PhysicsLayer.cs" />
   </ItemGroup>
   <ItemGroup>
