@@ -7,21 +7,20 @@ namespace ShootEmUp
     {
         public event Action<Bullet> OnDestroy;
 
+        [SerializeField] 
+        private Rigidbody2D _rigidbody2D;
+
+        [SerializeField] 
+        private SpriteRenderer _spriteRenderer;
+
         public bool IsPlayer { get; set; }
-
         public int Damage { get; set; }
-
-        [SerializeField] private Rigidbody2D _rigidbody2D;
-
-        [SerializeField] private SpriteRenderer _spriteRenderer;
-
+        
         private void OnCollisionEnter2D(Collision2D collision)
         {
-            var healComponent = collision.gameObject.GetComponent<IEnemyHealth>();
-            Debug.Log("OnCollisionEnter2D " + healComponent?.ToString());
+            var healComponent = collision.gameObject.GetComponent<IHealth>();
             if (healComponent != null)
             {
-                Debug.Log("OnCollisionEnter2D damage");
                 healComponent.TakeDamage(Damage);
             }
             OnDestroy?.Invoke(this);

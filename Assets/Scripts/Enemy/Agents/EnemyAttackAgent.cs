@@ -2,55 +2,49 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class EnemyAttackAgent : MonoBehaviour
+    public sealed class EnemyAttackAgent 
     {
-        public delegate void FireHandler(GameObject enemy, Vector2 position, Vector2 direction);
+        public delegate void FireHandler(Vector2 position, Vector2 direction);
 
         public event FireHandler OnFire;
 
-        [SerializeField] private WeaponComponent weaponComponent;
-        [SerializeField] private EnemyMoveAgent moveAgent;
-        [SerializeField] private float countdown;
+        private readonly WeaponComponent _weaponComponent;
+        [SerializeField] private float _countdown = 1;
 
-        private GameObject target;
-        private float currentTime;
+        private Character _target;
+        private float _currentTime;
 
-        public void SetTarget(GameObject target)
+        public EnemyAttackAgent(WeaponComponent weaponComponent)
         {
-            this.target = target;
+            _weaponComponent = weaponComponent;
+        }
+
+        public void SetTarget(Character target)
+        {
+            _target = target;
         }
 
         public void Reset()
         {
-            this.currentTime = this.countdown;
+            _currentTime = _countdown;
         }
 
-        private void FixedUpdate()
+        public void TryFire()
         {
-            if (!this.moveAgent.IsReached)
+            _currentTime -= Time.fixedDeltaTime;
+            if (_currentTime <= 0)
             {
-                return;
-            }
-
-            if (!this.target.GetComponent<PlayerHitPointsComponent>().IsHitPointsExists())
-            {
-                return;
-            }
-
-            this.currentTime -= Time.fixedDeltaTime;
-            if (this.currentTime <= 0)
-            {
-                this.Fire();
-                this.currentTime += this.countdown;
+                Fire();
+                _currentTime += _countdown;
             }
         }
 
         private void Fire()
         {
-            var startPosition = this.weaponComponent.Position;
-            var vector = (Vector2) this.target.transform.position - startPosition;
+            var startPosition = _weaponComponent.Position;
+            var vector = (Vector2) _target.Position - startPosition;
             var direction = vector.normalized;
-            this.OnFire?.Invoke(this.gameObject, startPosition, direction);
+            OnFire?.Invoke(startPosition, direction);
         }
     }
 }

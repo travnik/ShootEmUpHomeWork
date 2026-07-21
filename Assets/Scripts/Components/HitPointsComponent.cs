@@ -3,17 +3,15 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class HitPointsComponent : MonoBehaviour, IEnemyHealth
+    public sealed class HitPointsComponent : MonoBehaviour, IHealth
     {
         public event Action<GameObject> OnHpEmpty;
 
-        [SerializeField] private int _hitPoints;
-
-        //private TeamComponent _team;
+        [SerializeField] 
+        private int _hitPoints;
 
         private void Awake()
         {
-            //_team = GetComponent<TeamComponent>();
         }
 
         public bool IsHitPointsExists()
@@ -23,15 +21,6 @@ namespace ShootEmUp
 
         public void TakeDamage(int damage)
         {
-            //if (_team?.IsPlayer == team.IsPlayer)
-            //{
-            //    return;
-            //}
-
-            //if (other.TryGetComponent(out HitPointsComponent hitPoints))
-            //{
-            //    hitPoints.TakeDamage(bullet.Damage);
-            //}
             _hitPoints -= damage;
             if (!IsHitPointsExists())
             {

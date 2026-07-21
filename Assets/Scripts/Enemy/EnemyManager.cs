@@ -7,42 +7,45 @@ namespace ShootEmUp
     public sealed class EnemyManager : MonoBehaviour
     {
         [SerializeField]
-        private EnemyPool _enemyPool;
+        private EnemySpawner _enemySpawner;
 
         [SerializeField]
         private BulletSystem _bulletSystem;
+
+        [SerializeField] 
+        private Character _character;
         
-        private readonly HashSet<GameObject> m_activeEnemies = new();
+        private readonly HashSet<Enemy> _activeEnemies = new();
 
         private IEnumerator Start()
         {
             while (true)
             {
                 yield return new WaitForSeconds(1);
-                var enemy = this._enemyPool.SpawnEnemy();
-                if (enemy != null)
+                if (_enemySpawner.TrySpawnEnemy(out var enemy))
                 {
-                    if (this.m_activeEnemies.Add(enemy))
+                    if (_activeEnemies.Add(enemy))
                     {
-                        enemy.GetComponent<HitPointsComponent>().OnHpEmpty += this.OnDestroyed;
-                        enemy.GetComponent<EnemyAttackAgent>().OnFire += this.OnFire;
+                        enemy.SetTarget(_character);
+                        enemy.OnHpEmpty += OnDestroyed;
+                        enemy.OnFire += OnFire;
                     }    
                 }
             }
         }
 
-        private void OnDestroyed(GameObject enemy)
+        private void OnDestroyed(Enemy enemy)
         {
-            if (m_activeEnemies.Remove(enemy))
+            if (_activeEnemies.Remove(enemy))
             {
-                enemy.GetComponent<HitPointsComponent>().OnHpEmpty -= this.OnDestroyed;
-                enemy.GetComponent<EnemyAttackAgent>().OnFire -= this.OnFire;
+                enemy.OnHpEmpty -= OnDestroyed;
+                enemy.OnFire -= OnFire;
 
-                _enemyPool.UnspawnEnemy(enemy);
+                _enemySpawner.UnspawnEnemy(enemy);
             }
         }
 
-        private void OnFire(GameObject enemy, Vector2 position, Vector2 direction)
+        private void OnFire(Vector2 position, Vector2 direction)
         {
             _bulletSystem.FlyBulletByArgs(
                 new BulletSystem.BulletArgs

@@ -2,41 +2,40 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class EnemyMoveAgent : MonoBehaviour
+    public sealed class EnemyMoveAgent 
     {
-        public bool IsReached
+        public bool IsReached { get; private set; }
+
+        private readonly MoveComponent _moveComponent;
+        private Vector2 _destination;
+
+        public EnemyMoveAgent(MoveComponent moveComponent)
         {
-            get { return this.isReached; }
+            _moveComponent = moveComponent;
         }
-
-        [SerializeField] private MoveComponent moveComponent;
-
-        private Vector2 destination;
-
-        private bool isReached;
 
         public void SetDestination(Vector2 endPoint)
         {
-            this.destination = endPoint;
-            this.isReached = false;
+            _destination = endPoint;
+            IsReached = false;
         }
 
-        private void FixedUpdate()
+        public void Move()
         {
-            if (this.isReached)
+            if (IsReached)
             {
                 return;
             }
             
-            var vector = this.destination - (Vector2) this.transform.position;
+            var vector = _destination - (Vector2)_moveComponent.Position;
             if (vector.magnitude <= 0.25f)
             {
-                this.isReached = true;
+                IsReached = true;
                 return;
             }
 
             var direction = vector.normalized * Time.fixedDeltaTime;
-            this.moveComponent.MoveByRigidbodyVelocity(direction);
+            _moveComponent.MoveByRigidbodyVelocity(direction);
         }
     }
 }

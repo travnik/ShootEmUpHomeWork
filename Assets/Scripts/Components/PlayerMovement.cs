@@ -4,7 +4,8 @@ namespace ShootEmUp
 {
     public class PlayerMovement : MonoBehaviour
     {
-        [SerializeField] private float _speed = 5.0f;
+        [SerializeField] 
+        private float _speed = 5.0f;
 
         private Rigidbody2D _rigidbody2D;
         private InputService _inputService;

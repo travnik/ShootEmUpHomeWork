@@ -9,10 +9,17 @@ namespace ShootEmUp
         [SerializeField]
         private int _initialCount = 50;
         
-        [SerializeField] private Transform _container;
-        [SerializeField] private Bullet _prefab;
-        [SerializeField] private Transform _worldTransform;
-        [SerializeField] private LevelBounds _levelBounds;
+        [SerializeField] 
+        private Transform _container;
+
+        [SerializeField] 
+        private Bullet _prefab;
+
+        [SerializeField] 
+        private Transform _worldTransform;
+
+        [SerializeField] 
+        private LevelBounds _levelBounds;
 
         private readonly Queue<Bullet> _bulletPools = new();
         private readonly HashSet<Bullet> _activeBullets = new();
@@ -79,7 +86,6 @@ namespace ShootEmUp
         {
             if (_activeBullets.Remove(bullet))
             {
-                //bullet.OnCollisionEntered -= OnBulletCollision;
                 bullet.OnDestroy -= BulletOnOnDestroy;
                 bullet.transform.SetParent(_container);
                 _bulletPools.Enqueue(bullet);

@@ -3,11 +3,12 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class PlayerHitPointsComponent : MonoBehaviour, IEnemyHealth
+    public sealed class PlayerHitPointsComponent : MonoBehaviour, IHealth
     {
         public event Action<GameObject> OnHpEmpty;
 
-        [SerializeField] private int _hitPoints;
+        [SerializeField] 
+        private int _hitPoints;
 
         public bool IsHitPointsExists()
         {

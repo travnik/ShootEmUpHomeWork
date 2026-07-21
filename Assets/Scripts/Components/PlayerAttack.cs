@@ -10,9 +10,14 @@ namespace ShootEmUp
 {
     public class PlayerAttack : MonoBehaviour
     {
-        [SerializeField] private BulletSystem _bulletSystem;
-        [SerializeField] private BulletConfig _bulletConfig;
-        [SerializeField] private Transform _firePoint;
+        [SerializeField] 
+        private BulletSystem _bulletSystem;
+
+        [SerializeField] 
+        private BulletConfig _bulletConfig;
+
+        [SerializeField]
+        private Transform _firePoint;
 
         private InputService _inputService;
 

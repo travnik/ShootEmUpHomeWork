@@ -4,25 +4,20 @@ namespace ShootEmUp
 {
     public sealed class GameManager : MonoBehaviour
     {
-        [SerializeField] private GameObject _character;
-        private PlayerHitPointsComponent _playerHitPointsComponent;
-
-        private void Awake()
-        {
-            _playerHitPointsComponent = _character.GetComponent<PlayerHitPointsComponent>();
-        }
+        [SerializeField] 
+        private Character _character;
 
         private void OnEnable()
         {
-            _playerHitPointsComponent.OnHpEmpty += OnCharacterDeath;
+            _character.OnDead += OnCharacterDeath;
         }
 
         private void OnDisable()
         {
-            _playerHitPointsComponent.OnHpEmpty -= OnCharacterDeath;
+            _character.OnDead -= OnCharacterDeath;
         }
 
-        private void OnCharacterDeath(GameObject _)
+        private void OnCharacterDeath(Character _)
         {
             FinishGame();
         }
