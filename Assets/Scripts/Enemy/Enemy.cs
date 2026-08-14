@@ -1,10 +1,9 @@
 ﻿using System;
 using UnityEngine;
-using UnityEngine.PlayerLoop;
 
 namespace ShootEmUp
 {
-    public class Enemy : MonoBehaviour
+    public class Enemy : MonoBehaviour, IGameListenerFixedUpdate
     {
         public event Action<Enemy> OnHpEmpty;
         public event EnemyAttackAgent.FireHandler OnFire;
@@ -12,32 +11,6 @@ namespace ShootEmUp
         private EnemyMoveAgent _enemyMoveAgent;
         private EnemyAttackAgent _enemyAttackAgent;
         private HitPointsComponent _hitPointsComponent;
-
-        private void Awake()
-        {
-            var moveComponent = GetComponent<MoveComponent>();
-            var weaponComponent = GetComponent<WeaponComponent>();
-            _enemyMoveAgent = new EnemyMoveAgent(moveComponent);
-            _enemyAttackAgent = new EnemyAttackAgent(weaponComponent);
-            _hitPointsComponent = GetComponent<HitPointsComponent>();
-
-            _hitPointsComponent.OnHpEmpty += HitPointsComponentOnHpEmpty;
-            _enemyAttackAgent.OnFire += (position, direction) => OnFire?.Invoke(position, direction);
-        }
-
-        private void FixedUpdate()
-        {
-            _enemyMoveAgent.Move();
-            if (_enemyMoveAgent.IsReached)
-            { 
-                _enemyAttackAgent.TryFire();
-            }
-        }
-
-        private void HitPointsComponentOnHpEmpty(GameObject obj)
-        {
-            OnHpEmpty?.Invoke(this);
-        }
 
         public void SetParent(Transform parent)
         {
@@ -62,7 +35,38 @@ namespace ShootEmUp
         private void OnDestroy()
         {
             _hitPointsComponent.OnHpEmpty -= HitPointsComponentOnHpEmpty;
-            _enemyAttackAgent.OnFire -= OnFire;
+            _enemyAttackAgent.OnFire -= EnemyAttackAgentOnOnFire;
+        }
+
+        private void EnemyAttackAgentOnOnFire(Vector2 position, Vector2 direction)
+        {
+            OnFire?.Invoke(position, direction);
+        }
+
+        private void HitPointsComponentOnHpEmpty(GameObject obj)
+        {
+            OnHpEmpty?.Invoke(this);
+        }
+
+        private void Awake()
+        {
+            var moveComponent = GetComponent<MoveComponent>();
+            var weaponComponent = GetComponent<WeaponComponent>();
+            _enemyMoveAgent = new EnemyMoveAgent(moveComponent);
+            _enemyAttackAgent = new EnemyAttackAgent(weaponComponent);
+            _hitPointsComponent = GetComponent<HitPointsComponent>();
+
+            _hitPointsComponent.OnHpEmpty += HitPointsComponentOnHpEmpty;
+            _enemyAttackAgent.OnFire += EnemyAttackAgentOnOnFire;
+        }
+
+        public void FixedTickGame(float fixedDeltaTime)
+        {
+            _enemyMoveAgent.Move(fixedDeltaTime);
+            if (_enemyMoveAgent.IsReached)
+            {
+                _enemyAttackAgent.TryFire(fixedDeltaTime);
+            }
         }
     }
 }

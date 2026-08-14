@@ -10,10 +10,6 @@ namespace ShootEmUp
         [SerializeField] 
         private int _hitPoints;
 
-        private void Awake()
-        {
-        }
-
         public bool IsHitPointsExists()
         {
             return _hitPoints > 0;

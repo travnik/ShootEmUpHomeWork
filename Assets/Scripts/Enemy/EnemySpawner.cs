@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class EnemySpawner : MonoBehaviour
+    public sealed class EnemySpawner : MonoBehaviour, IGameListenerAwake
     {
         private const int CountEnemy = 7;
 
@@ -23,7 +23,7 @@ namespace ShootEmUp
 
         private readonly Queue<Enemy> _enemyPool = new();
         
-        private void Awake()
+        public void GameAwake()
         {
             for (var i = 0; i < CountEnemy; i++)
             {

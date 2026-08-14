@@ -4,6 +4,8 @@ namespace ShootEmUp
 {
     public sealed class EnemyMoveAgent 
     {
+        private const float VectorMagnitude = 0.25f;
+
         public bool IsReached { get; private set; }
 
         private readonly MoveComponent _moveComponent;
@@ -20,7 +22,7 @@ namespace ShootEmUp
             IsReached = false;
         }
 
-        public void Move()
+        public void Move(float fixedDeltaTime)
         {
             if (IsReached)
             {
@@ -28,13 +30,13 @@ namespace ShootEmUp
             }
             
             var vector = _destination - (Vector2)_moveComponent.Position;
-            if (vector.magnitude <= 0.25f)
+            if (vector.magnitude <= VectorMagnitude)
             {
                 IsReached = true;
                 return;
             }
 
-            var direction = vector.normalized * Time.fixedDeltaTime;
+            var direction = vector.normalized * fixedDeltaTime;
             _moveComponent.MoveByRigidbodyVelocity(direction);
         }
     }

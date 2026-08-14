@@ -18,19 +18,19 @@ namespace ShootEmUp
             _inputService = GetComponent<InputService>();
         }
 
-        private void Update()
+        public void TickGame(float deltaTime)
         {
             _horizontalDirection = _inputService.GetHorizontalAxis();
         }
 
-        private void FixedUpdate()
+        public void FixedTickGame(float fixedDeltaTime)
         {
-            MoveByRigidbodyVelocity();
+            MoveByRigidbodyVelocity(fixedDeltaTime);
         }
 
-        public void MoveByRigidbodyVelocity()
+        public void MoveByRigidbodyVelocity(float fixedDeltaTime)
         {
-            var moveVector = new Vector2(x: _horizontalDirection, y: 0) * Time.fixedDeltaTime;
+            var moveVector = new Vector2(x: _horizontalDirection, y: 0) * fixedDeltaTime;
             var nextPosition = _rigidbody2D.position + moveVector * _speed;
             _rigidbody2D.MovePosition(nextPosition);
         }

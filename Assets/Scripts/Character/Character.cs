@@ -1,12 +1,9 @@
 ﻿using System;
 using UnityEngine;
-using UnityEngine.PlayerLoop;
-using UnityEngine.TextCore.Text;
-using static ShootEmUp.EnemyAttackAgent;
 
 namespace ShootEmUp
 {
-    public class Character : MonoBehaviour
+    public class Character : MonoBehaviour, IGameListenerAwake, IGameListenerUpdate, IGameListenerFixedUpdate
     {
         public event Action<Character> OnDead;
 
@@ -14,18 +11,18 @@ namespace ShootEmUp
 
         private PlayerMovement _playerMovement;
 
+        private PlayerAttack _playerAttack;
+
         public Vector2 Position => transform.position;
         
-        private void Awake()
+        public void GameAwake()
         {
             _playerHitPointsComponent = GetComponent<PlayerHitPointsComponent>();
-            
+            _playerHitPointsComponent.OnHpEmpty += OnHpEmpty;
+            _playerMovement = GetComponent<PlayerMovement>();
+            _playerAttack = GetComponent<PlayerAttack>();
         }
 
-        private void OnEnable()
-        {
-            _playerHitPointsComponent.OnHpEmpty += OnHpEmpty;
-        }
         private void OnDisable()
         {
             _playerHitPointsComponent.OnHpEmpty -= OnHpEmpty;
@@ -34,6 +31,17 @@ namespace ShootEmUp
         private void OnHpEmpty(GameObject _)
         {
             OnDead?.Invoke(this);
+        }
+
+        public void TickGame(float deltaTime)
+        {
+            _playerMovement.TickGame(deltaTime);
+        }
+
+        public void FixedTickGame(float fixedDeltaTime)
+        {
+            _playerMovement.FixedTickGame(fixedDeltaTime);
+            _playerAttack.FixedTickGame(fixedDeltaTime);
         }
     }
 }

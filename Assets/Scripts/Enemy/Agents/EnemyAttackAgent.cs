@@ -9,7 +9,7 @@ namespace ShootEmUp
         public event FireHandler OnFire;
 
         private readonly WeaponComponent _weaponComponent;
-        [SerializeField] private float _countdown = 1;
+        private const float Countdown = 1;
 
         private Character _target;
         private float _currentTime;
@@ -26,16 +26,16 @@ namespace ShootEmUp
 
         public void Reset()
         {
-            _currentTime = _countdown;
+            _currentTime = Countdown;
         }
 
-        public void TryFire()
+        public void TryFire(float fixedDeltaTime)
         {
-            _currentTime -= Time.fixedDeltaTime;
+            _currentTime -= fixedDeltaTime;
             if (_currentTime <= 0)
             {
                 Fire();
-                _currentTime += _countdown;
+                _currentTime += Countdown;
             }
         }
 

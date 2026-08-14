@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace ShootEmUp
 {
-    public sealed class BulletSystem : MonoBehaviour
+    public sealed class BulletSystem : MonoBehaviour, IGameListenerAwake, IGameListenerFixedUpdate
     {
         [SerializeField]
         private int _initialCount = 50;
@@ -23,16 +23,16 @@ namespace ShootEmUp
 
         private readonly Queue<Bullet> _bulletPools = new();
         private readonly HashSet<Bullet> _activeBullets = new();
-        
-        private void Awake()
+
+        public void GameAwake()
         {
             for (var i = 0; i < _initialCount; i++)
             {
                 CreateBulletInPool(_container);
             }
         }
-        
-        private void FixedUpdate()
+
+        public void FixedTickGame(float fixedDeltaTime)
         {
             var cacheBullets = _activeBullets.ToArray();
 

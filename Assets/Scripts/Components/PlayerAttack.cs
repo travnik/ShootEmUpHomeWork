@@ -1,23 +1,14 @@
-﻿using ShootEmUp;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace ShootEmUp
 {
     public class PlayerAttack : MonoBehaviour
     {
-        [SerializeField] 
-        private BulletSystem _bulletSystem;
+        [SerializeField] private BulletSystem _bulletSystem;
 
-        [SerializeField] 
-        private BulletConfig _bulletConfig;
+        [SerializeField] private BulletConfig _bulletConfig;
 
-        [SerializeField]
-        private Transform _firePoint;
+        [SerializeField] private Transform _firePoint;
 
         private InputService _inputService;
 
@@ -30,7 +21,7 @@ namespace ShootEmUp
             _inputService = GetComponent<InputService>();
         }
 
-        private void FixedUpdate()
+        public void FixedTickGame(float fixedDeltaTime)
         {
             if (_inputService.OnShoot())
             {
