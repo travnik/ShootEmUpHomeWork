@@ -7,6 +7,10 @@ namespace ShootEmUp
     {
         public event Action<GameObject> OnHpEmpty;
 
+        public event Action<int> OnChangeHp;
+
+        public int HitPoints => _hitPoints;
+
         [SerializeField] 
         private int _hitPoints;
 
@@ -17,7 +21,12 @@ namespace ShootEmUp
 
         public void TakeDamage(int damage)
         {
-            _hitPoints -= damage;
+            if (damage != 0)
+            {
+                _hitPoints -= damage;
+                OnChangeHp?.Invoke(_hitPoints);
+            }
+
             Debug.Log($"Player damage {damage}. Heal: {_hitPoints}");
             if (!IsHitPointsExists())
             {

@@ -18,9 +18,10 @@ namespace ShootEmUp
         public void GameAwake()
         {
             _playerHitPointsComponent = GetComponent<PlayerHitPointsComponent>();
-            _playerHitPointsComponent.OnHpEmpty += OnHpEmpty;
             _playerMovement = GetComponent<PlayerMovement>();
             _playerAttack = GetComponent<PlayerAttack>();
+
+            _playerHitPointsComponent.OnHpEmpty += OnHpEmpty;
         }
 
         private void OnDisable()

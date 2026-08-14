@@ -25,7 +25,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 112}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 5863
+  controlID: 8221
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -157,7 +157,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 5871
+  controlID: 8222
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -183,7 +183,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 5872
+  controlID: 8223
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -1199,6 +1199,9 @@ MonoBehaviour:
     - m_Data: 34582
     - m_Data: 34584
     - m_Data: 34752
+    - m_Data: 34754
+    - m_Data: 39100
+    - m_Data: 39102
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1226,8 +1229,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_AssetTreeState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: []
+    scrollPos: {x: 0, y: 321}
+    m_SelectedIDs:
+    - m_Data: -7914
     m_LastClickedID:
       m_Data: 0
     m_ExpandedIDs:
@@ -1247,6 +1251,9 @@ MonoBehaviour:
     - m_Data: 34582
     - m_Data: 34584
     - m_Data: 34752
+    - m_Data: 34754
+    - m_Data: 39100
+    - m_Data: 39102
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1274,8 +1281,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
-    m_LastClickedInstanceID: 0
+    m_SelectedInstanceIDs:
+    - m_Data: -7914
+    m_LastClickedInstanceID: -7914
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -1451,6 +1459,7 @@ MonoBehaviour:
       - m_Data: -7986
       - m_Data: -7914
       - m_Data: -7898
+      - m_Data: -7894
       - m_Data: -7892
       - m_Data: -7560
       - m_Data: -7228
@@ -1556,7 +1565,7 @@ MonoBehaviour:
     m_CachedPref: -283.56924
     m_ControlHash: 1412526313
     m_PrefName: Preview_InspectorPreview
-  m_LastInspectedObjectInstanceID: -1
+  m_LastInspectedObjectInstanceID: -7914
   m_LastVerticalScrollValue: 0
   m_GlobalObjectId: 
   m_InspectorMode: 0
@@ -1608,7 +1617,7 @@ MonoBehaviour:
     m_CachedPref: -396.5539
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
-  m_LastInspectedObjectInstanceID: -1
+  m_LastInspectedObjectInstanceID: -7914
   m_LastVerticalScrollValue: 0
   m_GlobalObjectId: 
   m_InspectorMode: 1

@@ -19,12 +19,12 @@ namespace UI.Screens
             _startButton.onClick.AddListener(() =>
             {
 
-                WaitAndStart(this.GetCancellationTokenOnDestroy())
+                WaitAndStartAsync(this.GetCancellationTokenOnDestroy())
                     .Forget();
             });
         }
 
-        private async UniTask WaitAndStart(CancellationToken cancellationToken)
+        private async UniTask WaitAndStartAsync(CancellationToken cancellationToken)
         {
             _startButton.gameObject.SetActive(false);
             for (var i = 3; i > 0; i--)

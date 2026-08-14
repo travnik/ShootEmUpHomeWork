@@ -1,12 +1,16 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Threading;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 
 namespace ShootEmUp
 {
     public sealed class EnemyManager : MonoBehaviour, IGameStartListener, IGameListenerFixedUpdate
     {
+        public event Action<Enemy> OnEnemyDead;
+
         [SerializeField]
         private EnemySpawner _enemySpawner;
 
@@ -27,6 +31,7 @@ namespace ShootEmUp
 
                 _enemySpawner.UnspawnEnemy(enemy);
             }
+            OnEnemyDead?.Invoke(enemy);
         }
 
         private void OnFire(Vector2 position, Vector2 direction)
@@ -45,14 +50,18 @@ namespace ShootEmUp
 
         public void StartGame()
         {
-            StartCoroutine(InitEnemy());
+            InitEnemyAsync(this.GetCancellationTokenOnDestroy())
+                .Forget();
         }
 
-        private IEnumerator InitEnemy()
+        private async UniTask InitEnemyAsync(CancellationToken cancellationToken)
         {
             while (true)
             {
-                yield return new WaitForSeconds(1);
+                await UniTask.Delay(
+                    delayTimeSpan: TimeSpan.FromSeconds(1),
+                    cancellationToken: cancellationToken
+                );
                 if (_enemySpawner.TrySpawnEnemy(out var enemy))
                 {
                     if (_activeEnemies.Add(enemy))
