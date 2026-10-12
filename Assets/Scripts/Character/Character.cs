@@ -1,5 +1,6 @@
 ﻿using System;
 using UnityEngine;
+using Zenject;
 
 namespace ShootEmUp
 {
@@ -14,7 +15,18 @@ namespace ShootEmUp
         private PlayerAttack _playerAttack;
 
         public Vector2 Position => transform.position;
-        
+
+        [Inject]
+        public void Construct(
+            IBulletSystem bulletSystem,
+            IInputService inputService
+        )
+        {
+            Debug.Log("Character construct");
+            //_bulletSystem = bulletSystem;
+            //_inputService = inputService;
+        }
+
         public void GameAwake()
         {
             _playerHitPointsComponent = GetComponent<PlayerHitPointsComponent>();

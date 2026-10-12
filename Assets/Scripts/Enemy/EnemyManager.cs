@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Threading;
 using Cysharp.Threading.Tasks;
 using UnityEngine;
+using Zenject;
 
 namespace ShootEmUp
 {
@@ -14,13 +15,19 @@ namespace ShootEmUp
         [SerializeField]
         private EnemySpawner _enemySpawner;
 
-        [SerializeField]
-        private BulletSystem _bulletSystem;
-
         [SerializeField] 
         private Character _character;
         
+        private IBulletSystem _bulletSystem;
         private readonly HashSet<Enemy> _activeEnemies = new();
+
+        [Inject]
+        public void Construct(
+            IBulletSystem bulletSystem
+        )
+        {
+            _bulletSystem = bulletSystem;
+        }
 
         private void OnDestroyed(Enemy enemy)
         {
@@ -37,7 +44,7 @@ namespace ShootEmUp
         private void OnFire(Vector2 position, Vector2 direction)
         {
             _bulletSystem.FlyBulletByArgs(
-                new BulletSystem.BulletArgs
+                new BulletArgs
                 {
                     IsPlayer = false,
                     PhysicsLayer = (int)PhysicsLayer.EnemyBullet,
@@ -54,7 +61,9 @@ namespace ShootEmUp
                 .Forget();
         }
 
-        private async UniTask InitEnemyAsync(CancellationToken cancellationToken)
+        private async UniTask InitEnemyAsync(
+            CancellationToken cancellationToken
+        )
         {
             while (true)
             {
@@ -62,14 +71,13 @@ namespace ShootEmUp
                     delayTimeSpan: TimeSpan.FromSeconds(1),
                     cancellationToken: cancellationToken
                 );
-                if (_enemySpawner.TrySpawnEnemy(out var enemy))
+
+                if (_enemySpawner.TrySpawnEnemy(out var enemy)
+                    && _activeEnemies.Add(enemy))
                 {
-                    if (_activeEnemies.Add(enemy))
-                    {
-                        enemy.SetTarget(_character);
-                        enemy.OnHpEmpty += OnDestroyed;
-                        enemy.OnFire += OnFire;
-                    }
+                    enemy.SetTarget(_character);
+                    enemy.OnHpEmpty += OnDestroyed;
+                    enemy.OnFire += OnFire;
                 }
             }
         }

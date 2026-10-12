@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 4249531304039814043}
   - component: {fileID: 3926786964091724597}
   - component: {fileID: -6969898150752139577}
-  - component: {fileID: 8829375833853354569}
   - component: {fileID: 583349327124885760}
   - component: {fileID: 8918140093382102820}
   - component: {fileID: 6913875446594913922}
@@ -175,7 +174,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52112fd3e5414bf991b1d54804cb28f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isPlayer: 1
+  _isPlayer: 0
 --- !u!114 &-6969898150752139577
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189,18 +188,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShootEmUp.PlayerMovement
   _speed: 5
---- !u!114 &8829375833853354569
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 809540891661548873}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e8af5475d88e2f24ba68c8f69141ec7d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShootEmUp.InputService
 --- !u!114 &583349327124885760
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -213,7 +200,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2e674784bb053a47b9922678ecbb604, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShootEmUp.PlayerAttack
-  _bulletSystem: {fileID: 0}
   _bulletConfig: {fileID: 11400000, guid: 7138ae5d32d814e0ca50c616c65ea105, type: 2}
   _firePoint: {fileID: 3926786963072264220}
 --- !u!114 &8918140093382102820

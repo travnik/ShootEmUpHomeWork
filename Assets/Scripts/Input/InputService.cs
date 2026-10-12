@@ -2,7 +2,7 @@
 
 namespace ShootEmUp
 {
-   public class InputService : MonoBehaviour
+   public class InputService : MonoBehaviour, IInputService
    {
        public bool OnShoot()
        {

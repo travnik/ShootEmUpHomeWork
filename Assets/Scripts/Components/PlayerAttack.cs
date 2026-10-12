@@ -1,27 +1,38 @@
 ﻿using UnityEngine;
+using Zenject;
 
 namespace ShootEmUp
 {
     public class PlayerAttack : MonoBehaviour
     {
-        [SerializeField] private BulletSystem _bulletSystem;
+        private IBulletSystem _bulletSystem;
 
-        [SerializeField] private BulletConfig _bulletConfig;
+        [SerializeField]
+        private BulletConfig _bulletConfig;
 
-        [SerializeField] private Transform _firePoint;
+        [SerializeField]
+        private Transform _firePoint;
 
-        private InputService _inputService;
+        private IInputService _inputService;
 
         private Vector2 FirePointPosition => _firePoint.position;
 
         private Quaternion FirePointRotation => _firePoint.rotation;
 
-        private void Awake()
+        [Inject]
+        public void Construct(
+            IBulletSystem bulletSystem,
+            IInputService inputService
+        )
         {
-            _inputService = GetComponent<InputService>();
+            Debug.Log("PlayerAttack constructor");
+            _bulletSystem = bulletSystem;
+            _inputService = inputService;
         }
 
-        public void FixedTickGame(float fixedDeltaTime)
+        public void FixedTickGame(
+            float fixedDeltaTime
+        )
         {
             if (_inputService.OnShoot())
             {
@@ -32,7 +43,7 @@ namespace ShootEmUp
         private void Shoot()
         {
             _bulletSystem.FlyBulletByArgs(
-                new BulletSystem.BulletArgs
+                new BulletArgs
                 {
                     IsPlayer = true,
                     PhysicsLayer = (int)_bulletConfig.PhysicsLayer,

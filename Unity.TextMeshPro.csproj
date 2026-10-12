@@ -61,65 +61,65 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.18f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Dropdown.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\FontFeatureCommonGPOS.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Settings.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Text.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextProcessingStack.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMPro_MeshUtilities.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\AssemblyInfo.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Asset.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontFeatureTable.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\FastAction.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_CharacterInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_DynamicFontAssetUtilities.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ResourcesManager.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMPro_EventManager.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ColorGradient.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontFeaturesCommon.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_RichTextTagsCommon.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextParsingUtilities.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SubMeshUI.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextProcessingCommon.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_InputValidator.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SubMesh.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontAssetUtilities.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_DefaultControls.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Compatibility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_UpdateManager.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteCharacter.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteGlyph.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ListPool.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ShaderUtilities.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Style.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\MaterialReferenceManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_UpdateRegistery.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteAnimator.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextUtilities.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_MeshInfo.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ScrollbarEventHandler.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteAsset.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SelectionCaret.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_LineInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_InputField.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteAssetImportFormats.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\ITextPreProcessor.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_CoroutineTween.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMPro_ExtensionMethods.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextElement_Legacy.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TextMeshProUGUI.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontAsset.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontAssetCommon.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Character.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TextMeshPro.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TextContainer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_StyleSheet.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Dropdown.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\FontFeatureCommonGPOS.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Text.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMPro_MeshUtilities.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\AssemblyInfo.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontFeatureTable.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\FastAction.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_CharacterInfo.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_DynamicFontAssetUtilities.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ResourcesManager.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SubMeshUI.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextProcessingCommon.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_InputValidator.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontAssetUtilities.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_DefaultControls.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_UpdateManager.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Compatibility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteGlyph.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Style.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\MaterialReferenceManager.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_UpdateRegistery.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_TextUtilities.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteAsset.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SelectionCaret.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_InputField.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_SpriteAssetImportFormats.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_ObjectPool.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_FontAssetCommon.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\FontFeatureCommonGSUB.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_MaterialManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Character.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TextMeshPro.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\FontFeatureCommon.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TextContainer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_StyleSheet.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_PackageResourceImporter.cs" />
     <Compile Include="Library\PackageCache\com.unity.ugui@2e4da8434a5c\Runtime\TMP\TMP_Sprite.cs" />
   </ItemGroup>
@@ -675,12 +675,8 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.18f1\Editor\Data\PlaybackEngines\MetroSupport\UnityEditor.UWP.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="TextMateSharpPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="TextMateSharpPlastic.Grammars">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.Grammars.dll</HintPath>
+    <Reference Include="Zenject-usage">
+      <HintPath>Assets\Plugins\Zenject\Source\Usage\Zenject-usage.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.VersionHandler">
@@ -695,48 +691,28 @@
       <HintPath>Library\PackageCache\com.unity.ext.nunit@d8c07649098d\net40\unity-custom\nunit.framework.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Analytics.Tracker">
-      <HintPath>Library\PackageCache\com.unity.analytics@c9d14a6bdec6\Unity.Analytics.Tracker.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Analytics.Editor">
-      <HintPath>Library\PackageCache\com.unity.analytics@c9d14a6bdec6\Unity.Analytics.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Google.VersionHandlerImpl">
       <HintPath>Assets\MobileDependencyResolver\Editor\1.2.185\Google.VersionHandlerImpl.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Plastic.Antlr3.Runtime">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.JarResolver">
       <HintPath>Assets\MobileDependencyResolver\Editor\1.2.185\Google.JarResolver.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="OnigwrapPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\Onigwrap\OnigwrapPlastic.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Pdb">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.Pdb.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Plastic.Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Rocks">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.Rocks.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\log4netPlastic.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Mdb">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.Mdb.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="unityplastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\unityplastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Analytics.StandardEvents">
-      <HintPath>Library\PackageCache\com.unity.analytics@c9d14a6bdec6\AnalyticsStandardEvents\Unity.Analytics.StandardEvents.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.PackageManagerResolver">

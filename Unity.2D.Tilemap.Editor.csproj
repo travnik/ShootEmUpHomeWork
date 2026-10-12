@@ -61,121 +61,121 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.18f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteAddPopup.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\GridPaintPaletteWindowActiveTargets.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSet.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilePaletteActiveTargetsProperties.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\RotateTool.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\FillTool.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridSelectionEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteContextMenuHandler.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushPickStoreSettings.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TextUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardErrorElement.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesPopup.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushInspector.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\PaintableSceneViewGrid.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickElement.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteCreateTargetsDropdownMenu.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\SceneViewGridManager.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActivePaletteDropdownMenu.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\PickingTool.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardButton.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardFirstUserElement.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\FlipTool.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteDragHandler.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPalettes.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintPaletteClipboard.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileTemplate.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardViewElement.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickItemElement.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrush.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\TilemapEditorToolPreferences.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\GridPaintingToolbar.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\SceneViewOpenTilePaletteHelper.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteOverlayUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushModalElement.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActiveTargetsPopup.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\SceneViewOpenTilePaletteOverlay.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\SceneViewTilemapFocusOverlay.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionTool.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\External\GridView.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilemapFocusModeUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\PaintableGrid.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\TilemapEditorToolPreferencesAsset.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardOverlay.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintPaletteWindow.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSetImporterEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSetUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintSortingAttribute.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionToolEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileDragAndDropManager.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushInspectorPopup.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\ObjectCreationMenu\DefaultAssetCreation.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TileSetImporterDragAndDropManipulator.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickOverlay.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActiveTargetsButton.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushesDropdown.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushPickStore.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilePaletteSaveUtility.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\BrushToolsAttribute.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintTargetsDropdown.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteAddPopup.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\PositionTileTemplate.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesButton.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\ObjectCreationMenu\GameObjectCreation.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickPanelPopup.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridEditorUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\GridPaintPaletteWindowActiveTargets.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSet.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilePaletteActiveTargetsProperties.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionRotationTool.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\RotateTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\FillTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPanelButton.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridSelectionEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteContextMenuHandler.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActiveTargetsDropdownMenu.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickButton.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushPickStoreSettings.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteWhiteboxPalettesDropdown.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TextUtility.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSetImporter.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\TilemapEditorTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionMoveTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilePaletteWhiteboxSamplesUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardErrorElement.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridSelection.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\MoveTool.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesPopup.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushInspector.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\BoxTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\GridPaintPaletteWindowSplitView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\PaintableSceneViewGrid.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteCreateTargetsDropdownMenu.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\SceneViewGridManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActivePaletteDropdownMenu.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesLabel.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushInspectorElement.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionScaleTool.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\PickingTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardPanelPopup.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilePalettePrefabUtility.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteMouseCursorUtility.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintingState.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintPaletteWindowPreferences.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilemapEditorToolButton.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardButton.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\PaintTool.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteOverlayToolbarElementAttribute.cs" />
-    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesDropdownToggle.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardFirstUserElement.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActivePalettePopup.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesDropdownToggle.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\FlipTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\EraseTool.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteDragHandler.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteOverlayToolbarElementAttribute.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPalettesDropdown.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteUtility.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPalettes.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintPaletteClipboard.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileTemplate.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\BoolFieldOverlayPopupWindow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardViewElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickItemElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrush.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\TilemapEditorToolPreferences.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintCreateTargetsDropdown.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\GridPaintingToolbar.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\SelectTool.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\SceneViewOpenTilePaletteHelper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteOverlayUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushModalElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActiveTargetsPopup.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardElement.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\AssemblyInfo.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilesetImporterElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\SceneViewOpenTilePaletteOverlay.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileDragAndDropHoverData.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\SceneViewTilemapFocusOverlay.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\CreateTileFromPaletteAttribute.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\External\GridView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilemapFocusModeUtility.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\External\RenameableLabel.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\PaintableGrid.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\TilemapEditorToolPreferencesAsset.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionTransformTool.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TilemapPrefabStageHelper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteClipboardOverlay.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushesDropdownMenu.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileDragAndDrop.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintPaletteWindow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSetImporterEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileSet\TileSetUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaintSortingAttribute.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\EditorTools\GridSelection\GridSelectionToolEditor.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilemapEditorToolbarStrip.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteWhiteboxPaletteDropdownMenu.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\TileDragAndDropManager.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteBrushes.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushInspectorPopup.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\ObjectCreationMenu\DefaultAssetCreation.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridPaletteAddWhiteboxPopup.cs" />
     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushEditorBase.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteBrushPickOverlay.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TilePaletteActiveTargetsButton.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\TileSetImporterDragAndDropManipulator.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushesDropdown.cs" />
+    <Compile Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\GridBrushPickStore.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Library\PackageCache\com.unity.2d.tilemap@06f4a9532942\Editor\UI\GridPaintPaletteWindowLight.uss" />
@@ -749,12 +749,8 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.18f1\Editor\Data\PlaybackEngines\MetroSupport\UnityEditor.UWP.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="TextMateSharpPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="TextMateSharpPlastic.Grammars">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\TextMateSharpPlastic.Grammars.dll</HintPath>
+    <Reference Include="Zenject-usage">
+      <HintPath>Assets\Plugins\Zenject\Source\Usage\Zenject-usage.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.VersionHandler">
@@ -769,48 +765,28 @@
       <HintPath>Library\PackageCache\com.unity.ext.nunit@d8c07649098d\net40\unity-custom\nunit.framework.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Analytics.Tracker">
-      <HintPath>Library\PackageCache\com.unity.analytics@c9d14a6bdec6\Unity.Analytics.Tracker.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Analytics.Editor">
-      <HintPath>Library\PackageCache\com.unity.analytics@c9d14a6bdec6\Unity.Analytics.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Google.VersionHandlerImpl">
       <HintPath>Assets\MobileDependencyResolver\Editor\1.2.185\Google.VersionHandlerImpl.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Plastic.Antlr3.Runtime">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.JarResolver">
       <HintPath>Assets\MobileDependencyResolver\Editor\1.2.185\Google.JarResolver.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="OnigwrapPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\TextMateSharp\Onigwrap\OnigwrapPlastic.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Pdb">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.Pdb.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Plastic.Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Rocks">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.Rocks.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\log4netPlastic.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Mdb">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.Mdb.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="unityplastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e\Lib\Editor\unityplastic.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Analytics.StandardEvents">
-      <HintPath>Library\PackageCache\com.unity.analytics@c9d14a6bdec6\AnalyticsStandardEvents\Unity.Analytics.StandardEvents.dll</HintPath>
+    <Reference Include="Zenject.ReflectionBaking.Mono.Cecil">
+      <HintPath>Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Lib\Zenject.ReflectionBaking.Mono.Cecil.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.PackageManagerResolver">
@@ -1327,13 +1303,13 @@
       <Project>{1DC8D614-4EA8-BE56-E9D7-17B98FB1FF23}</Project>
       <Name>UnityEngine.UI</Name>
     </ProjectReference>
-    <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{8BB894E4-15F0-3A70-B0BC-B8A4463B8603}</Project>
-      <Name>UnityEditor.TestRunner</Name>
-    </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
       <Project>{C3A51718-A50C-1522-1D7D-F347148B3966}</Project>
       <Name>UnityEngine.TestRunner</Name>
+    </ProjectReference>
+    <ProjectReference Include="UnityEditor.TestRunner.csproj">
+      <Project>{8BB894E4-15F0-3A70-B0BC-B8A4463B8603}</Project>
+      <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
