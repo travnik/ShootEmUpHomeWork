@@ -11,8 +11,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnityEngine.UI", "UnityEngi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject", "Zenject.csproj", "{E9F0BF0C-55F7-C3B5-DE45-B2B7BE190023}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{412F1904-1EC0-023C-69B6-8093F59EA576}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnityEditor.UI", "UnityEditor.UI.csproj", "{308482C0-8E14-970E-37CD-981C8D564BC4}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject-UnitTests-Editor", "Zenject-UnitTests-Editor.csproj", "{C209BE53-5C36-0630-B791-5B2441274B62}"
@@ -32,6 +30,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject-IntegrationTests-Editor", "Zenject-IntegrationTests-Editor.csproj", "{25CC2646-001F-AA9E-A09C-12149EFF598E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.AI.Navigation.Editor", "Unity.AI.Navigation.Editor.csproj", "{A8BCDDC8-E89B-4FA6-F3FA-DD150B61ED2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{412F1904-1EC0-023C-69B6-8093F59EA576}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.VisualStudio.Editor", "Unity.VisualStudio.Editor.csproj", "{6968D0E9-723D-D25F-D52F-6BB9DF5146DB}"
 EndProject
@@ -91,10 +91,6 @@ Global
 		{E9F0BF0C-55F7-C3B5-DE45-B2B7BE190023}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E9F0BF0C-55F7-C3B5-DE45-B2B7BE190023}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E9F0BF0C-55F7-C3B5-DE45-B2B7BE190023}.Release|Any CPU.Build.0 = Release|Any CPU
-		{412F1904-1EC0-023C-69B6-8093F59EA576}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{412F1904-1EC0-023C-69B6-8093F59EA576}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{412F1904-1EC0-023C-69B6-8093F59EA576}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{412F1904-1EC0-023C-69B6-8093F59EA576}.Release|Any CPU.Build.0 = Release|Any CPU
 		{308482C0-8E14-970E-37CD-981C8D564BC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{308482C0-8E14-970E-37CD-981C8D564BC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{308482C0-8E14-970E-37CD-981C8D564BC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -135,6 +131,10 @@ Global
 		{A8BCDDC8-E89B-4FA6-F3FA-DD150B61ED2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A8BCDDC8-E89B-4FA6-F3FA-DD150B61ED2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A8BCDDC8-E89B-4FA6-F3FA-DD150B61ED2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{412F1904-1EC0-023C-69B6-8093F59EA576}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{412F1904-1EC0-023C-69B6-8093F59EA576}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{412F1904-1EC0-023C-69B6-8093F59EA576}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{412F1904-1EC0-023C-69B6-8093F59EA576}.Release|Any CPU.Build.0 = Release|Any CPU
 		{6968D0E9-723D-D25F-D52F-6BB9DF5146DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{6968D0E9-723D-D25F-D52F-6BB9DF5146DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6968D0E9-723D-D25F-D52F-6BB9DF5146DB}.Release|Any CPU.ActiveCfg = Release|Any CPU

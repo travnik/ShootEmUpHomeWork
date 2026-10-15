@@ -74,3 +74,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd4dbe3a446b5024099236b766fee002, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShootEmUp.ProjectInstaller
+  _enemyBulletConfig: {fileID: 11400000, guid: 73f6e7c813757a44c81c157703812ce6, type: 2}

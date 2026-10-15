@@ -836,6 +836,7 @@ MonoBehaviour:
   _hitPointsShowerValueText: {fileID: 4590353885980366474}
   _scoreShowerValueText: {fileID: 8165266572888792788}
   _pauseButton: {fileID: 7134141568987103538}
+  _gameLoop: {fileID: 0}
 --- !u!1 &3559553657719260504
 GameObject:
   m_ObjectHideFlags: 0
@@ -2108,7 +2109,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 723886370313756258}
-  - component: {fileID: 8394951037221742606}
   m_Layer: 5
   m_Name: ManagerScreens
   m_TagString: Untagged
@@ -2135,26 +2135,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &8394951037221742606
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8147491328991293292}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2a167901a4914b28865016ec818ac971, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _screensGameInit:
-  - {fileID: 8813730550509543027}
-  _screensGamePlaying:
-  - {fileID: 2470393631149245078}
-  _screensGamePause:
-  - {fileID: 2575328819632161879}
-  _screensGameFinish:
-  - {fileID: 2998866344813087773}
 --- !u!1 &8593024897063289398
 GameObject:
   m_ObjectHideFlags: 0
@@ -2209,6 +2189,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _startButton: {fileID: 4813894990161137525}
   _timeRemainText: {fileID: 6519471439346814857}
+  _gameLoop: {fileID: 0}
 --- !u!1 &8907092834733940630
 GameObject:
   m_ObjectHideFlags: 0
